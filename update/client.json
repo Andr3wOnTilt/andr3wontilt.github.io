@@ -3,13 +3,13 @@
     "Link": "https://site.ultrasmp.org/update/FClient.exe",
     "Modpacks": [
         {
-            "Name": "UltraSMP Mod Pack (Base)",
+            "Name": "UltraSMP (Base)",
             "Minecraft": "26.3",
             "Loader": "Fabric",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Mods.zip"
         },
         {
-            "Name": "UltraSMP Mod Pack (Plus)",
+            "Name": "UltraSMP (Plus)",
             "Minecraft": "26.3",
             "Loader": "Fabric",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Plus-Mods.zip"
@@ -18,7 +18,7 @@
     "Texturepacks": [
         {
             "Name": "UltraSMP Texture Pack",
-            "Minecraft": "1.21.x",
+            "Minecraft": "26.x",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Texture-Pack.zip"
         }
     ]
