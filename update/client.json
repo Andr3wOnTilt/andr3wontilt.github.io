@@ -1,4 +1,18 @@
 {
-    "Version":"1.0",
-    "Link":"https://site.ultrasmp.org/update/FClient.exe"
+    "Version": "1.0",
+    "Link": "https://site.ultrasmp.org/update/FClient.exe",
+    "Modpacks": [
+        {
+            "Name": "UltraSMP Mod Pack (Base)",
+            "Minecraft": "26.3",
+            "Loader": "Fabric",
+            "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Mods.zip"
+        },
+        {
+            "Name": "UltraSMP Mod Pack (Plus)",
+            "Minecraft": "26.3",
+            "Loader": "Fabric",
+            "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Plus-Mods.zip"
+        }
+    ]
 }
