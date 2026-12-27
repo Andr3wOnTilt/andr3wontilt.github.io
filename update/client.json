@@ -1,17 +1,19 @@
 {
-    "Version": "1.0",
-    "Link": "https://site.ultrasmp.org/update/FClient.exe",
+    "Version": "1.1",
+    "Link": "https://site.ultrasmp.org/update/UltraClient.exe",
     "Modpacks": [
         {
-            "Name": "UltraSMP (Base)",
+            "Name": "Ultra SMP (Base)",
             "Minecraft": "26.3",
             "Loader": "Fabric",
+            "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/smp_snow_bg.png",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Mods.zip"
         },
         {
-            "Name": "UltraSMP (Plus)",
+            "Name": "Ultra SMP (Plus)",
             "Minecraft": "26.3",
             "Loader": "Fabric",
+            "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/smp_snow_bg.png",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Plus-Mods.zip"
         }
     ],
@@ -19,6 +21,7 @@
         {
             "Name": "UltraSMP Texture Pack",
             "Minecraft": "26.x",
+            "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/smp_beacon_bg.jpeg",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Texture-Pack.zip"
         }
     ]
