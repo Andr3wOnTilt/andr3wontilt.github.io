@@ -14,5 +14,12 @@
             "Loader": "Fabric",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Plus-Mods.zip"
         }
+    ],
+    "Texturepacks": [
+        {
+            "Name": "UltraSMP Texture Pack",
+            "Minecraft": "1.21.x",
+            "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Texture-Pack.zip"
+        }
     ]
 }
