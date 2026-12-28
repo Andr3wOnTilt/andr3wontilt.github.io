@@ -787,7 +787,7 @@ main {
 
 .quick-links {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 
@@ -1933,6 +1933,67 @@ body:has(.admin-video-dialog[open]) {
   color: var(--texture-credit);
 }
 
+/* UltraClient */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.feature-card {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.feature-shot {
+  display: block;
+  border-bottom: 1px solid var(--border);
+}
+
+.feature-shot:focus-visible {
+  outline-offset: -3px;
+}
+
+.feature-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.feature-caption {
+  padding: 22px 24px 26px;
+}
+
+.feature-label {
+  color: var(--blue);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.feature-caption h3 {
+  margin: 4px 0 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.feature-caption p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.68;
+}
+
+.feature-note {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
 @media (max-width: 940px) {
   .download-layout {
     grid-template-columns: 1fr;
@@ -1994,6 +2055,7 @@ body:has(.admin-video-dialog[open]) {
     padding-top: 0;
   }
 
+  .feature-grid,
   .choice-grid {
     grid-template-columns: 1fr;
   }

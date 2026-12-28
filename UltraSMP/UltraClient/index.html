@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#090909">
+  <script>
+    (() => {
+      const key = "ultrasmp-theme";
+      let theme = "dark";
+      try {
+        const saved = localStorage.getItem(key);
+        if (saved === "light" || saved === "dark") theme = saved;
+      } catch (error) {}
+      window.ULTRASMP_THEME = theme;
+      document.documentElement.dataset.theme = theme;
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "light" ? "#f6f5f2" : "#090909");
+    })();
+  </script>
+  <meta name="description" content="Scarica UltraClient, il launcher Minecraft di UltraSMP per Windows: installa mod pack e texture pack, organizza i tuoi giochi e rivedi i tuoi screenshot.">
+  <meta name="keywords" content="UltraClient, UltraSMP, launcher Minecraft, Windows, mod pack, texture pack, Fabric, download">
+  <meta name="author" content="OmegaDEV">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="bingbot" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="application-name" content="UltraSMP">
+  <meta name="apple-mobile-web-app-title" content="UltraSMP">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="msapplication-TileColor" content="#090909">
+  <meta name="msapplication-TileImage" content="https://site.ultrasmp.org/UltraSMP/images/lp-icon.png">
+  <title>UltraClient — Il launcher Minecraft di UltraSMP</title>
+  <link rel="canonical" href="https://site.ultrasmp.org/UltraSMP/UltraClient/">
+  <link rel="alternate" hreflang="it-IT" href="https://site.ultrasmp.org/UltraSMP/UltraClient/">
+  <link rel="alternate" hreflang="x-default" href="https://site.ultrasmp.org/UltraSMP/UltraClient/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UltraSMP">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="UltraClient — Il launcher Minecraft di UltraSMP">
+  <meta property="og:description" content="Scarica UltraClient, il launcher Minecraft di UltraSMP per Windows: installa mod pack e texture pack, organizza i tuoi giochi e rivedi i tuoi screenshot.">
+  <meta property="og:url" content="https://site.ultrasmp.org/UltraSMP/UltraClient/">
+  <meta property="og:image" content="https://site.ultrasmp.org/UltraSMP/images/social-ultrasmp.jpg">
+  <meta property="og:image:secure_url" content="https://site.ultrasmp.org/UltraSMP/images/social-ultrasmp.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="UltraSMP — immagine ufficiale del server Minecraft">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UltraClient — Il launcher Minecraft di UltraSMP">
+  <meta name="twitter:description" content="Scarica UltraClient, il launcher Minecraft di UltraSMP per Windows: installa mod pack e texture pack, organizza i tuoi giochi e rivedi i tuoi screenshot.">
+  <meta name="twitter:image" content="https://site.ultrasmp.org/UltraSMP/images/social-ultrasmp.jpg">
+  <meta name="twitter:image:alt" content="UltraSMP — immagine ufficiale del server Minecraft">
+  <link rel="preload" href="../assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/lp-icon.png">
+  <link rel="apple-touch-icon" sizes="64x64" href="../images/lp-icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../loader.js?v=4"></script>
+  <script src="../site.config.js"></script>
+  <script src="../site.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "UltraClient — Il launcher Minecraft di UltraSMP",
+      "url": "https://site.ultrasmp.org/UltraSMP/UltraClient/",
+      "description": "Scarica UltraClient, il launcher Minecraft di UltraSMP per Windows: installa mod pack e texture pack, organizza i tuoi giochi e rivedi i tuoi screenshot.",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "UltraSMP",
+        "url": "https://site.ultrasmp.org/UltraSMP/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="page header-inner">
+      <a class="brand" href="../" aria-label="UltraSMP — Sito ufficiale — Home">
+        <img class="brand-logo" src="../images/lp-icon.png" alt="" width="32" height="32">
+        <span class="wordmark">UltraSMP</span>
+        <span class="brand-tag">Sito ufficiale</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a class="nav-link" href="../">Home</a>
+        <a class="nav-link" href="../novita/">Novità</a>
+        <a class="nav-link" href="../Packs/">Packs</a>
+        <a class="nav-link" href="./" aria-current="page">UltraClient</a>
+        <a class="nav-link" href="https://ultrasmp.gitbook.io/wiki" target="_blank" rel="noopener noreferrer" data-wiki-link>
+          Wiki <span class="external-mark" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="download-main" id="main">
+    <div class="page">
+      <nav class="breadcrumbs" aria-label="Percorso">
+        <a href="../">Home</a>
+        <span aria-hidden="true">/</span>
+        <span>UltraClient</span>
+      </nav>
+
+      <section class="pack-hero" aria-labelledby="client-title">
+        <p class="eyebrow">Launcher per Windows</p>
+        <h1 id="client-title">UltraClient</h1>
+        <p>Il launcher Minecraft di UltraSMP. Installa i pack del server, tieni insieme i tuoi giochi e parti dalla Home.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://site.ultrasmp.org/update/UltraClient.exe" download="UltraClient.exe">Scarica UltraClient</a>
+          <a class="button button-secondary" href="#funzioni">Guarda le funzionalità</a>
+        </div>
+      </section>
+
+      <section class="section" id="funzioni" aria-labelledby="features-title">
+        <div class="section-head">
+          <h2 id="features-title">Cosa puoi fare</h2>
+        </div>
+
+        <div class="feature-grid">
+          <figure class="feature-card">
+            <a class="feature-shot" href="images/home.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot di Home a dimensione intera">
+              <img src="images/home.png" alt="Home di UltraClient con il gioco UltraSMP (Plus), il pulsante Gioca e i comandi Mod e Impostazioni" width="1494" height="889">
+            </a>
+            <figcaption class="feature-caption">
+              <span class="feature-label">Home</span>
+              <h3>Premi Gioca e sei dentro.</h3>
+              <p>La Home mostra il gioco selezionato, con versione, ultima partita e tempo di gioco. Dal menu sotto il pulsante passi a un altro gioco; Mod e Impostazioni sono lì accanto.</p>
+            </figcaption>
+          </figure>
+          <figure class="feature-card">
+            <a class="feature-shot" href="images/giochi.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot di Giochi a dimensione intera">
+              <img src="images/giochi.png" alt="Pagina I tuoi giochi con i filtri Vanilla, Fabric e Forge, la ricerca e la scheda Nuovo gioco" width="1494" height="889">
+            </a>
+            <figcaption class="feature-caption">
+              <span class="feature-label">Giochi</span>
+              <h3>Tutti i tuoi giochi in una pagina.</h3>
+              <p>Ogni gioco ha la sua scheda, con versione e loader. Filtra tra Vanilla, Fabric e Forge, cercalo per nome oppure creane uno con Nuovo gioco.</p>
+            </figcaption>
+          </figure>
+          <figure class="feature-card">
+            <a class="feature-shot" href="images/scarica.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot di Scarica a dimensione intera">
+              <img src="images/scarica.png" alt="Catalogo Scarica con Ultra SMP Base, Ultra SMP Plus e UltraSMP Texture Pack" width="1494" height="889" loading="lazy">
+            </a>
+            <figcaption class="feature-caption">
+              <span class="feature-label">Scarica</span>
+              <h3>I pack di UltraSMP, da installare con un clic.</h3>
+              <p>Nel catalogo trovi il mod pack Base, il mod pack Plus e il texture pack di UltraSMP. Scegli quello che ti serve e premi Installa.</p>
+            </figcaption>
+          </figure>
+          <figure class="feature-card">
+            <a class="feature-shot" href="images/foto.png" target="_blank" rel="noopener" aria-label="Apri lo screenshot di Foto a dimensione intera">
+              <img src="images/foto.png" alt="Galleria Foto con tre screenshot scattati su UltraSMP (Plus)" width="1494" height="889" loading="lazy">
+            </a>
+            <figcaption class="feature-caption">
+              <span class="feature-label">Foto</span>
+              <h3>I tuoi screenshot, già in ordine.</h3>
+              <p>Scatta con F2 mentre giochi: le foto di tutti i tuoi giochi finiscono qui, con il nome del gioco e l'ora dello scatto.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="feature-note">Nella barra laterale trovi anche Skin, Profilo e Opzioni.</p>
+      </section>
+
+      <div class="download-layout" id="download">
+        <section class="download-card" aria-labelledby="download-title">
+          <div class="download-pack-head">
+            <img class="pack-icon" src="../images/lp-icon.png" alt="" width="58" height="58">
+            <div>
+              <h2 id="download-title">Scarica UltraClient</h2>
+              <p class="pack-kicker">UltraClient.exe</p>
+            </div>
+          </div>
+
+          <dl class="download-meta">
+            <div>
+              <dt>Versione</dt>
+              <dd data-client-version>1.2.1</dd>
+            </div>
+            <div>
+              <dt>Sistema</dt>
+              <dd>Windows</dd>
+            </div>
+          </dl>
+
+          <a class="button button-primary download-button" href="https://site.ultrasmp.org/update/UltraClient.exe" download="UltraClient.exe">Scarica UltraClient</a>
+          <p class="download-hint">L'app non ha una firma digitale, quindi Windows potrebbe mostrare un avviso al primo avvio. Scaricala solo da questo sito.</p>
+        </section>
+
+        <aside class="download-aside" aria-labelledby="start-title">
+          <h2 id="start-title">Per iniziare</h2>
+          <ol>
+            <li>Scarica e apri <code>UltraClient.exe</code>.</li>
+            <li>Vai su <strong>Scarica</strong> e installa Ultra SMP Base o Plus.</li>
+            <li>Torna alla <strong>Home</strong>, seleziona il gioco e premi <strong>Gioca</strong>.</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Mostra la versione pubblicata in update/client.json, la stessa fonte del client.
+    fetch("../../update/client.json")
+      .then((response) => (response.ok ? response.json() : null))
+      .then((client) => {
+        if (client && client.Version) {
+          document.querySelector("[data-client-version]").textContent = client.Version;
+        }
+      })
+      .catch(() => {});
+  </script>
+
+  <footer class="site-footer">
+    <div class="page footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-head">
+          <img class="footer-brand-logo" src="../images/lp-icon.png" alt="Logo LP" width="32" height="32" loading="lazy">
+          <strong>UltraSMP</strong>
+        </div>
+        <p class="footer-copyright">Copyright &copy; 2023–2026 UltraSMP · Sito creato da: <span class="credit-omega">OmegaDEV</span> · Sviluppatore del server MC: <span class="credit-xedo">_Xedo_</span></p>
+      </div>
+
+      <div class="footer-tools">
+        <nav class="footer-nav" aria-label="Collegamenti del sito">
+          <a href="../">Home</a>
+          <a href="../novita/">Novità</a>
+          <a href="../Packs/">Packs</a>
+          <a href="./">UltraClient</a>
+          <a href="https://ultrasmp.gitbook.io/wiki" target="_blank" rel="noopener noreferrer" data-wiki-link>Wiki ↗</a>
+        </nav>
+        <div class="theme-switch" role="group" aria-label="Tema del sito">
+          <button class="theme-button" type="button" data-theme-set="light" aria-label="Tema chiaro" title="Tema chiaro" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+          </button>
+          <button class="theme-button" type="button" data-theme-set="dark" aria-label="Tema scuro" title="Tema scuro" aria-pressed="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="page texture-credit">
+      <p class="footer-heading">Crediti e attribuzioni</p>
+      <p>Il pacchetto texture è curato e mantenuto da <span class="credit-texture">Andr3wOnTilt</span>. Alcuni asset grafici provengono da texture pack di terze parti e sono utilizzati esclusivamente per uso personale, come integrazioni visive per UltraSMP e non come opere originali. La titolarità dei singoli asset resta ai rispettivi autori.</p>
+    </div>
+  </footer>
+</body>
+</html>
