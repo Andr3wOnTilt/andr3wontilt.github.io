@@ -1,11 +1,12 @@
 {
-    "Version": "1.2.3",
+    "Version": "1.2.4",
     "Link": "https://site.ultrasmp.org/update/UltraClient.exe",
     "Modpacks": [
         {
             "Name": "Ultra SMP (Base)",
             "Minecraft": "26.3",
             "Loader": "Fabric",
+            "Ram": 8,
             "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/smp_snow_bg.png",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Mods.zip"
         },
@@ -13,6 +14,7 @@
             "Name": "Ultra SMP (Plus)",
             "Minecraft": "26.3",
             "Loader": "Fabric",
+            "Ram": 8,
             "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/smp_snow_bg.png",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Plus-Mods.zip"
         }
