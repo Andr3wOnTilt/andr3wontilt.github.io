@@ -7,7 +7,7 @@
             "Minecraft": "26.3",
             "Loader": "Fabric",
             "Ram": 8,
-            "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/smp_snow_bg.png",
+            "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/2026-2027SMP.png",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Mods.zip"
         },
         {
@@ -15,7 +15,7 @@
             "Minecraft": "26.3",
             "Loader": "Fabric",
             "Ram": 8,
-            "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/smp_snow_bg.png",
+            "Background":"https://site.ultrasmp.org/assets/sprites/ultrasmp/2026-2027SMP.png",
             "Url": "https://site.ultrasmp.org/UltraSMP/downloadable/UltraSMP-Plus-Mods.zip"
         }
     ],
